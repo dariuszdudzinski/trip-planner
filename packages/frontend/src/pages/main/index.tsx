@@ -5,13 +5,13 @@ import { useState } from 'react';
 export default function Main() {
   const { messages, sendMessage, status } = useChat({
     transport: new DefaultChatTransport({
-      api: '/api/chat',
+      api: 'http://localhost:8080/api/chat',
     }),
   });
   const [input, setInput] = useState('');
 
   return (
-    <>
+    <div>
       {messages.map(message => (
         <div key={message.id}>
           {message.role === 'user' ? 'User: ' : 'AI: '}
@@ -40,6 +40,6 @@ export default function Main() {
           Submit
         </button>
       </form>
-    </>
+    </div>
   );
 }

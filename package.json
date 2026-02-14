@@ -7,7 +7,8 @@
     "build": "pnpm -r --if-present build",
     "test": "pnpm -r --if-present test",
     "lint": "pnpm -r --if-present lint",
-    "clean": "pnpm -r --if-present clean"
+    "clean": "pnpm -r --if-present clean",
+    "start": "pnpm -r --if-present start"
   },
   "keywords": [],
   "author": "Daro",
