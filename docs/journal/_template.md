@@ -1,6 +1,6 @@
 # YYYY-MM-DD: [Headline]
 
-> One sentence LinkedIn-ready summary of what happened this session.
+> One sentence summary of what happened this session.
 
 ## Session goal
 
@@ -19,16 +19,22 @@ What we set out to do.
 
 ## Learnings / surprises
 
-Honest reflections on what was harder, easier, or more interesting than expected.
+- Learning one
+- Learning two
 
 ## LinkedIn takeaway
 
-> Draft paragraph ready to post or adapt. Write in first person, accessible to non-engineers.
+<!--
+Short and personal. 3–4 sentences max. This is a starting point — tweak before posting.
+- For the first post or when relevant: open with the human motivation (why this project, why now)
+- What did this session involve?
+- One honest thing about working with Claude — what clicked, what needed pushing
+- Close with something real — uncertainty, satisfaction, what's next
+If the user shared personal context (family, motivation, backstory) during the session, use it.
+-->
+
+> Draft here.
 
 ## Next up
 
 - [ ] Next thing to tackle
-
-## Transcript
-
-Raw conversation: [transcripts/YYYY-MM-DD-topic.md](./transcripts/YYYY-MM-DD-topic.md) _(local only, gitignored)_

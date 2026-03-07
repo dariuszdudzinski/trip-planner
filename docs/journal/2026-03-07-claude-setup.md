@@ -4,7 +4,7 @@
 
 ## Session goal
 
-Initialise Claude Code for the repo — give it a clear picture of the project goal, architecture, and conventions so it can be a useful collaborator going forward.
+Initialise Claude Code for the repo — give it a clear picture of the project goal, architecture, and conventions so it can be a useful collaborator from the very start of each session, not something I have to re-brief every time.
 
 ## What we built / changed
 
@@ -22,18 +22,20 @@ Initialise Claude Code for the repo — give it a clear picture of the project g
 ## Learnings / surprises
 
 - `CLAUDE.md` is more like a system prompt for your AI pair programmer than a README — it should focus on *how to help*, not just *what the project is*.
-- Claude Code's slash commands (`.claude/commands/`) let you define project-specific workflows — useful for things like drafting journal entries at the end of a session.
+- Claude Code's slash commands (`.claude/commands/`) let you define project-specific workflows — a mechanism worth using more.
 
 ## LinkedIn takeaway
 
-> One thing I'm trying on this project: treating the AI assistant's context as a first-class engineering artifact. Instead of re-explaining the project at the start of every session, I wrote a `CLAUDE.md` file that captures the architecture, design constraints, and conventions. The key constraint worth documenting: the AI agent drives map changes via tools — there's no CRUD UI. Without that written down, any AI assistant would naturally suggest adding buttons. Explicit constraints in the repo = consistent help across sessions.
+> My goal this session was less about shipping code and more about setting up a good working relationship with my AI pair programmer. I wanted Claude to understand the project well enough that I didn't have to re-explain it at the start of every conversation.
+>
+> The thing I learned: `CLAUDE.md` isn't a README. A README is for humans reading GitHub. `CLAUDE.md` is a system prompt — it shapes how the AI helps you. The most important thing I put in it wasn't the tech stack, it was this: *the agent drives map changes, not the user*. No CRUD buttons. Without that written down explicitly, Claude would naturally suggest building a form to add locations. With it, it stays in the right mental model.
+>
+> What surprised me about working with Claude: it pushed back on some of my initial phrasings and suggested clearer ways to express the constraints. It wasn't just transcribing my instructions — it was helping me think through what actually mattered to document.
+>
+> Did I hit the goal? Mostly. Claude now starts each session with the right context. The next test is whether that holds when we get into harder problems — but so far, the investment in setup feels worth it.
 
 ## Next up
 
 - [ ] Add the first real agent tool: `add_marker` to place a location on the map
 - [ ] Define shared types for map markers / itinerary items in `packages/shared`
-- [ ] Set up this devlog workflow (done in this session via `/journal`)
-
-## Transcript
-
-Raw conversation: [transcripts/2026-03-07-claude-setup.md](./transcripts/2026-03-07-claude-setup.md) _(local only, gitignored)_
+- [ ] Set up this devlog workflow
