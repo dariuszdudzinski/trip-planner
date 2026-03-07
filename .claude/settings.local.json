@@ -1,7 +1,10 @@
 {
   "permissions": {
     "allow": [
-      "Bash(ls:*)"
+      "Bash(ls:*)",
+      "Bash(grep:*)",
+      "Bash(pnpm:*)",
+      "Bash(touch:*)"
     ],
     "deny": [
       "Read(packages/backend/.env)"
