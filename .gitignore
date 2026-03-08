@@ -12,5 +12,5 @@ count.txt
 .vinxi
 todos.json
 .idea
-/packages/frontend/build/
-/packages/backend/tsconfig.tsbuildinfo
+/packages/frontend/dist/
+*.tsbuildinfo

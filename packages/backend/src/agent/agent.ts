@@ -2,7 +2,7 @@ import { openai } from '@ai-sdk/openai';
 import { ToolLoopAgent } from 'ai';
 
 export const theAgent = new ToolLoopAgent({
-  model: openai('gpt-4'),
+  model: openai('gpt-4o-mini'),
   tools: {
     // web_search: openai.tools.webSearch({
     //   searchContextSize: 'low',
@@ -13,11 +13,5 @@ export const theAgent = new ToolLoopAgent({
     //     country: 'US',
     //   },
     // }),
-  },
-  providerOptions: {
-    openai: {
-      reasoningEffort: 'medium',
-      reasoningSummary: 'detailed',
-    },
   },
 });

@@ -4,7 +4,9 @@
       "Bash(ls:*)",
       "Bash(grep:*)",
       "Bash(pnpm:*)",
-      "Bash(touch:*)"
+      "Bash(touch:*)",
+      "Bash(pnpm list:*)",
+      "Bash(npm info:*)"
     ],
     "deny": [
       "Read(packages/backend/.env)"

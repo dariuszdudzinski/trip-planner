@@ -4,6 +4,8 @@
     "outDir": "./dist",
     "rootDir": "./src",
     "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
     "jsx": "react-jsx",
     "lib": [
       "DOM",
@@ -17,6 +19,6 @@
   "include": ["src"],
   "exclude": ["**/*.spec.ts"],
   "references": [
-//    { "path": "../shared" }
+    { "path": "../shared" }
   ]
 }

@@ -6,7 +6,7 @@
     "dev": "pnpm -r --if-present dev",
     "build": "pnpm -r --if-present build",
     "test": "pnpm -r --if-present test",
-    "lint": "pnpm -r --if-present lint",
+    "lint": "eslint packages/*/src",
     "clean": "pnpm -r --if-present clean",
     "start": "pnpm -r --if-present start"
   },
@@ -14,6 +14,8 @@
   "author": "Daro",
   "packageManager": "pnpm@10.17.1",
   "devDependencies": {
-    "typescript": "^5.9.3"
+    "eslint": "^9.0.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.0.0"
   }
 }

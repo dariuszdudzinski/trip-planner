@@ -8,6 +8,6 @@
   "include": ["src/**/*"],
   "exclude": ["**/*.spec.ts"],
   "references": [
-//    { "path": "../shared" }
+    { "path": "../shared" }
   ]
 }
