@@ -25,15 +25,23 @@ What we set out to do.
 ## LinkedIn takeaway
 
 <!--
-Short and personal. 3–4 sentences max. This is a starting point — tweak before posting.
-- For the first post or when relevant: open with the human motivation (why this project, why now)
-- What did this session involve?
-- One honest thing about working with Claude — what clicked, what needed pushing
-- Close with something real — uncertainty, satisfaction, what's next
+Short and personal. This is a starting point — tweak before posting.
+Structure that works well:
+- Open with something human/personal (family, context, what you were doing)
+- The vision or problem you're solving
+- "Can I do this better with AI?" framing if relevant
+- Here's what it looked like: 3 bullet steps
+- "That's it." or similar closer
+- End with where this is going
+
+Footer: inline link where relevant in the body, repo link at the bottom.
 If the user shared personal context (family, motivation, backstory) during the session, use it.
 -->
 
 > Draft here.
+>
+> ---
+> _[Full journal entry](#)_
 
 ## Next up
 

@@ -34,11 +34,25 @@ Set up a way to document the build as a learning journey, suitable both as a per
 
 ## LinkedIn takeaway
 
-> I started a side project: an AI trip planner for Thailand where a chatbot manages the map — no buttons, just conversation. Partly for fun, partly to get better at building with Claude. I'll be documenting each session here.
+> My family stays active and travels a lot — even today we jumped on a bike ride to enjoy the nice weather on Women's Day.
 >
-> This session was about building the habit of writing it all down. I asked Claude to set up a journaling structure — template, index, backfilled entries, a slash command to draft the entry at the end of each session. It did it in one shot. I pushed back on the tone, it rewrote it. That's the workflow.
+> I've had this vision for a while: a chatbot working directly with a map, that I could use to plan, iterate and manage our trips big and small. I could never find a tool that worked the way I wanted, so I thought — perfect playground to advance my AI-enhanced programming skills.
 >
-> First draft always needs a human. But having a first draft is the hard part.
+> The best question you can ask yourself when working with AI: "Can I do this better with AI?" Since I want this to be a learning exercise, building a journal and documenting decisions felt like a reasonable first step.
+>
+> Here's what it actually looked like:
+> - Opened Claude Code and asked it to build me a journal skill
+> - We iterated on the template, structure, tone, and even the LinkedIn draft format
+> - Now I type `/journal` at the end of a session, answer a few questions, and the entry is ready
+>
+> That's it.
+>
+> Not sure where this journey will take me, but I'll share what I learn here.
+>
+> ---
+> _[Full journal entry](https://github.com/dariuszdudzinski/trip-planner/blob/master/docs/journal/2026-03-07-journal-setup.md)_
+>
+> #BuildInPublic #ClaudeAI #SideProject #AIEngineering #SoftwareDevelopment
 
 ## Next up
 
